@@ -1,0 +1,47 @@
+{
+  "id": "560aaa8f-a3b7-4dbc-8a4f-c5ad4cb6cb16",
+  "title": "Torta margherita",
+  "slug": "torta-margherita",
+  "description": "Un dolce classico della pasticceria italiana, noto per la sua semplicità, raffinatezza e bontà, perfetto per la colazione e la merenda.",
+  "ingredients": [
+    "200 g farina 00",
+    "100 g fecola di patate",
+    "180 g zucchero semolato",
+    "5 uova (medie)",
+    "120 ml latte intero",
+    "130 g burro (morbido)",
+    "1 bustina lievito in polvere per dolci (16g)",
+    "1 pizzico sale",
+    "1 limone (buccia oppure estratto di vaniglia)"
+  ],
+  "steps": [
+    "Separa i tuorli dagli albumi",
+    "Monta i tuorli insieme allo zucchero e alla buccia grattugiata di limone, fino ad ottenere un composto chiaro e triplicato di volume",
+    "Aggiungi la farina, la fecola e il lievito setacciati più volte, in più riprese alternandole con il latte intero",
+    "Unisci il burro fuso e fatto raffreddare e monta a bassa velocità fino ad incorporarlo del tutto",
+    "In una ciotola a parte monta gli albumi a neve dolce con le fruste ben pulite",
+    "Unisci gli albumi alla massa montata, in più riprese, con la spatola mescolando dal basso verso l’alto senza far smontare il composto",
+    "Imburra o olia una tortiera da 24 cm di diametro, versa il contenuto al suo interno e cuoci in forno preriscaldato e statico a 170-180 gradi per circa 40 minuti",
+    "Controlla spesso durante gli ultimi minuti di cottura, se lo stecchino è asciutto la torta margherita è pronta",
+    "Sforna, fai raffreddare completamente ed estraila",
+    "Al termine aggiungi zucchero a velo in superficie e la torta margherita è pronta per essere gustata!"
+  ],
+  "prep_time": 10,
+  "cook_time": 40,
+  "servings": 10,
+  "difficulty": "facile",
+  "categories": [
+    "dolci",
+    "colazione",
+    "veloce"
+  ],
+  "notes": "Conserva la torta margherita sotto campana e consumala entro massimo 3 giorni.",
+  "source_url": "https://share.google/VoVVtOWyv8kJ7c5ef",
+  "source_type": "url",
+  "image_urls": [
+    "https://www.hovogliadidolce.it/wp-content/uploads/2015/09/Torta-margherita-ricetta-facile-per-la-colazione.jpg"
+  ],
+  "video_urls": [],
+  "created_at": "2026-12-15T08:33:39.219426+00:00",
+  "updated_at": null
+}
